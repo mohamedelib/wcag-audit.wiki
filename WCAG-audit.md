@@ -18,15 +18,15 @@ Background and foreground colors have a sufficient contrast ratio
 
 Document has a <title> element
 
-<html> element has a [lang] attribute
+`<html>` element has a [lang] attribute
 
-<html> element has a valid value for its [lang] attribute
+`<html>` element has a valid value for its [lang] attribute
 
 Links are distinguishable without relying on color.
 
-Lists contain only <li> elements and script supporting elements (<script> and <template>).
+Lists contain only `<li>` elements and script supporting elements (`<script> and <template>`).
 
-List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
+List items (`<li>`) are contained within <`ul>`, `<ol>` or `<menu>` parent elements
 
 Touch targets have sufficient size and spacing.
 
