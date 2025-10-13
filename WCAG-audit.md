@@ -52,6 +52,8 @@ Afbeeldingen hebben geen overbodige of herhaalde alt-teksten.
 ## Problemen en oplossingen
 
 Koppen slaan niveaus over
+<img width="701" height="442" alt="image" src="https://github.com/user-attachments/assets/a1211836-b7b8-4488-8114-9a562257703a" />
+
 Zorg dat de kopvolgorde logisch blijft, bijvoorbeeld `<h1>` gevolgd door `<h2>`, niet direct door `<h4>`.
 
 Gebruikersfocus blijft vastzitten in een gebied
@@ -64,12 +66,17 @@ Voeg een zichtbaar `<label>` of aria-label toe zodat schermlezers weten wat het 
 Zet `tabindex="-1"` op die elementen of verwijder `aria-hidden="true"` als ze interactief moeten zijn.
 
 `<iframe>` of <frame> heeft geen titel
+
+<img width="669" height="266" alt="image" src="https://github.com/user-attachments/assets/a71ae0f1-e93d-4df6-8a97-aebcc562685e" />
+
  Voeg een beschrijvende titel toe, bijvoorbeeld:
 
 `<iframe src="video.html" title="Introductievideo"></iframe>`
 
 
 Links hebben geen herkenbare naam
+<img width="688" height="292" alt="image" src="https://github.com/user-attachments/assets/fbc7ac23-3363-40e7-9076-21fe8981671b" />
+
 Geef links duidelijke tekst of gebruik een aria-label, bijvoorbeeld:
 
 `<a href="contact.html" aria-label="Ga naar contactpagina">`
