@@ -5,6 +5,8 @@ https://www.autobedrijfzaanstreek.nl/
 
 <img width="748" height="269" alt="image" src="https://github.com/user-attachments/assets/77b58c5a-c26d-48e2-9a6b-751532c96783" />
 
+# Wat goed ging: 
+
 De tabvolgorde op de site voelt logisch aan. Je beweegt soepel van het ene onderdeel naar het andere zonder dat je ergens blijft hangen.
 
 Nieuwe content krijgt meteen de juiste focus, waardoor gebruikers niet hoeven te zoeken waar ze gebleven waren.
@@ -47,7 +49,7 @@ ARIA-rollen zijn alleen toegepast waar ze thuishoren.
 
 Afbeeldingen hebben geen overbodige of herhaalde alt-teksten.
 
-Problemen en oplossingen
+## Problemen en oplossingen
 
 Koppen slaan niveaus over
 Zorg dat de kopvolgorde logisch blijft, bijvoorbeeld `<h1>` gevolgd door `<h2>`, niet direct door `<h4>`.
