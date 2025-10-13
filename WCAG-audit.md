@@ -58,8 +58,7 @@ Link text (and alternate text for images, when used as links) that is discernibl
 
 
 Interactive controls are keyboard focusable:
-website is niet helemaal toegankelijk voor keyboard gebruikers.
-Aangezien de tab volgorde niet goed is en je niet ziet wat je heb geselect. Verder is alles wat je wil bereiken niet bereikbaar met tabs.
+Tab functie werkt tijdens navigeren op de site. Dus het is geschikt voor mensen die alleen een keyboard gebruiken.
 
-Screenreader:
-Website is niet gemaakt voor screenreading. Aangezien de screenreader random tekst op een niet logische volgorde leest.
+Screenreader: 
+Screen reader werkt ook goed met gebruik van de tabfunctie.
