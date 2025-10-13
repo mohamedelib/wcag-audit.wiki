@@ -34,6 +34,16 @@ Properly ordered headings that do not skip levels convey the semantic structure 
 
 <img width="165" height="123" alt="image" src="https://github.com/user-attachments/assets/f1b10fc0-623d-4319-b327-136b9284248b" />
 
+
 [aria-hidden="true"] elements contain focusable descendents
 Focusable descendents within an [aria-hidden="true"] element prevent those interactive elements from being available to users of assistive technologies like screen readers. [Learn how aria-hidden affects focusable elements](https://dequeuniversity.com/rules/axe/4.10/aria-hidden-focus).
+
+<frame> or <iframe> elements do not have a title
+<img width="451" height="125" alt="image" src="https://github.com/user-attachments/assets/c50d227b-600f-4877-bc6e-0d57e4d4de38" />
+
+
+
+Links do not have a discernible name
+Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.10/link-name).
+<img width="664" height="190" alt="image" src="https://github.com/user-attachments/assets/0ffb1d9c-89af-4d8d-bc7a-92b27fcc2524" />
 
