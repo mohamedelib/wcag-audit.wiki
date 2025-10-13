@@ -36,7 +36,7 @@ Image elements do not have [alt] attributes that are redundant text.
 
 
 # Problemen:
-Handmatig
+
 Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading orde](https://dequeuniversity.com/rules/axe/4.10/heading-order)
 
 <img width="662" height="131" alt="image" src="https://github.com/user-attachments/assets/0aed52b7-c89b-419f-9103-2686fc2e75fb" />
