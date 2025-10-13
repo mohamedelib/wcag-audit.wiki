@@ -56,3 +56,10 @@ Links do not have a discernible name
 Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.10/link-name).
 <img width="664" height="190" alt="image" src="https://github.com/user-attachments/assets/0ffb1d9c-89af-4d8d-bc7a-92b27fcc2524" />
 
+
+Interactive controls are keyboard focusable:
+website is niet helemaal toegankelijk voor keyboard gebruikers.
+Aangezien de tab volgorde niet goed is en je niet ziet wat je heb geselect. Verder is alles wat je wil bereiken niet bereikbaar met tabs.
+
+Screenreader:
+Website is niet gemaakt voor screenreading. Aangezien de screenreader random tekst op een niet logische volgorde leest.
