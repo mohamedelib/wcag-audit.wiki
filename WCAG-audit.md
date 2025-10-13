@@ -39,7 +39,7 @@ De HTML-tag bevat een taalinstelling, en die is correct ingevuld.
 
 Links zijn duidelijk herkenbaar
 
-Lijsten bestaan alleen uit echte <li>-elementen, en die staan in <ul> of <ol>.
+Lijsten bestaan alleen uit echte <li> elementen, en die staan in <ul> of <ol>.
 
 Knoppen zijn groot genoeg om makkelijk aan te klikken, ook op een telefoon.
 
