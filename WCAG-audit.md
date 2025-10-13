@@ -11,7 +11,7 @@ Nieuwe content krijgt meteen de juiste focus, waardoor gebruikers niet hoeven te
 
 Alles wat buiten beeld valt, blijft netjes verborgen voor schermlezers. 
 
-Landmark-elementen zoals <main> en <nav> helpen bij een betere toetsenbordnavigatie. Het voelt gewoon natuurlijk aan om door de site te tabben.
+Landmark elementen zoals <main> en <nav> helpen bij een betere toetsenbordnavigatie. Het voelt gewoon natuurlijk aan om door de site te tabben.
 
 Interactieve onderdelen – knoppen, formulieren, links – laten duidelijk zien wat ze doen en in welke staat ze zijn.
 
