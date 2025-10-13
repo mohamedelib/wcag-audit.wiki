@@ -6,13 +6,20 @@ Geslaagde controles:
 [aria-*] attributes have valid values
 
 [aria-*] attributes are valid and not misspelled
+
 Image elements have [alt] attributes
+
 [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
 ARIA attributes are used as specified for the element's role
+
 Elements use only permitted ARIA attributes
+
 Background and foreground colors have a sufficient contrast ratio
+
 Document has a <title> element
+
 <html> element has a [lang] attribute
+
 <html> element has a valid value for its [lang] attribute
 
 Links are distinguishable without relying on color.
@@ -20,7 +27,9 @@ Links are distinguishable without relying on color.
 Lists contain only <li> elements and script supporting elements (<script> and <template>).
 
 List items (<li>) are contained within <ul>, <ol> or <menu> parent elements
+
 Touch targets have sufficient size and spacing.
+
 Uses ARIA roles only on compatible elements
 
 Image elements do not have [alt] attributes that are redundant text.
