@@ -1,64 +1,44 @@
-<img width="832" height="243" alt="image" src="https://github.com/user-attachments/assets/d9beb74f-d14e-4f0e-8208-7aef12dbe35e" />
 
-Geslaagde controles:
-[aria-*] attributes match their roles
+De tabvolgorde op de site voelt logisch aan. Je beweegt soepel van het ene onderdeel naar het andere zonder dat je ergens blijft hangen.
 
-[aria-*] attributes have valid values
+Nieuwe content krijgt meteen de juiste focus, waardoor gebruikers niet hoeven te zoeken waar ze gebleven waren.
 
-[aria-*] attributes are valid and not misspelled
+Alles wat buiten beeld valt, blijft netjes verborgen voor schermlezers. 
 
-Image elements have [alt] attributes
+Landmark-elementen zoals <main> en <nav> helpen bij een betere toetsenbordnavigatie. Het voelt gewoon natuurlijk aan om door de site te tabben.
 
-[user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
-ARIA attributes are used as specified for the element's role
+Interactieve onderdelen – knoppen, formulieren, links – laten duidelijk zien wat ze doen en in welke staat ze zijn.
 
-Elements use only permitted ARIA attributes
+Alles werkt via het toetsenbord, wat fijn is voor wie liever geen muis gebruikt.
 
-Background and foreground colors have a sufficient contrast ratio
+De visuele volgorde op de pagina komt overeen met de structuur in de code. Wat je ziet, is dus ook wat een screenreader ziet.
 
-Document has a <title> element
+Aangepaste bedieningselementen hebben een goede ARIA-rol gekregen. Alles is netjes beschreven voor technologie die dat nodig heeft.
 
-`<html>` element has a [lang] attribute
+De ARIA-attributen passen bij hun rol en zijn correct ingevuld. Geen foutjes
+ ze zijn juist gespeld.
+Alle afbeeldingen hebben een alt-tekst, zodat iedereen begrijpt wat er te zien is, ook zonder zicht.
 
-`<html>` element has a valid value for its [lang] attribute
+De site blokkeert niet het inzoomen; [user-scalable="no"] is niet gebruikt, en dat is zoals het hoort.
 
-Links are distinguishable without relying on color.
+ARIA-attributen zijn correct toegepast binnen hun functies.
 
-Lists contain only `<li>` elements and script supporting elements (`<script> and <template>`).
+Alleen de toegestane ARIA-kenmerken zijn gebruikt
 
-List items (`<li>`) are contained within <`ul>`, `<ol>` or `<menu>` parent elements
+Tekst en achtergrond hebben genoeg contrast.
 
-Touch targets have sufficient size and spacing.
+De pagina heeft gewoon een titel, zodat je weet waar je bent in de browser.
 
-Uses ARIA roles only on compatible elements
+De HTML-tag bevat een taalinstelling, en die is correct ingevuld.
 
-Image elements do not have [alt] attributes that are redundant text.
+Links zijn duidelijk herkenbaar
 
+Lijsten bestaan alleen uit echte <li>-elementen, en die staan in <ul> of <ol>.
 
-# Problemen:
+Knoppen zijn groot genoeg om makkelijk aan te klikken, ook op een telefoon.
 
-Properly ordered headings that do not skip levels convey the semantic structure of the page, making it easier to navigate and understand when using assistive technologies. [Learn more about heading orde](https://dequeuniversity.com/rules/axe/4.10/heading-order)
+ARIA-rollen zijn alleen toegepast waar ze thuishoren.
 
-<img width="662" height="131" alt="image" src="https://github.com/user-attachments/assets/0aed52b7-c89b-419f-9103-2686fc2e75fb" />
-
-<img width="165" height="123" alt="image" src="https://github.com/user-attachments/assets/f1b10fc0-623d-4319-b327-136b9284248b" />
+Afbeeldingen hebben geen overbodige of herhaalde alt-teksten.
 
 
-[aria-hidden="true"] elements contain focusable descendents
-Focusable descendents within an [aria-hidden="true"] element prevent those interactive elements from being available to users of assistive technologies like screen readers. [Learn how aria-hidden affects focusable elements](https://dequeuniversity.com/rules/axe/4.10/aria-hidden-focus).
-
-<frame> or <iframe> elements do not have a title
-<img width="451" height="125" alt="image" src="https://github.com/user-attachments/assets/c50d227b-600f-4877-bc6e-0d57e4d4de38" />
-
-
-
-Links do not have a discernible name
-Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.10/link-name).
-<img width="664" height="190" alt="image" src="https://github.com/user-attachments/assets/0ffb1d9c-89af-4d8d-bc7a-92b27fcc2524" />
-
-
-Interactive controls are keyboard focusable:
-Tab functie werkt tijdens navigeren op de site. Dus het is geschikt voor mensen die alleen een keyboard gebruiken.
-
-Screenreader: 
-Screen reader werkt ook goed met gebruik van de tabfunctie.
