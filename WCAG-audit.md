@@ -84,10 +84,10 @@ Geef links duidelijke tekst of gebruik een aria-label, bijvoorbeeld:
 `</a>`
 
 
-Interactieve knoppen zijn toetsenbordtoegankelijk
+## Interactieve knoppen zijn toetsenbordtoegankelijk
 Werkt prima alles is bereikbaar met de Tab-toets.
 
-Screenreader-ondersteuning
+## Screenreader-ondersteuning
 De schermlezer reageert goed op tabnavigatie. De basis van de toegankelijkheid is dus in orde.
 
 
